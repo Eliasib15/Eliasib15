@@ -1,16 +1,40 @@
-## Hi there 👋
+# Business Intelligence Portfolio 📊
 
-<!--
-**Eliasib15/Eliasib15** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+This repository showcases Business Intelligence projects focused on data analysis, visualization, and decision support across multiple business areas.
 
-Here are some ideas to get you started:
+The portfolio presents analytical approaches applied to different organizational functions, demonstrating how data can be used to support operational and strategic decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Tools & Technologies 🛠️
+- Power BI  
+- SQL  
+- Excel  
+- Python  
+- R Studio  
+
+---
+
+## Analytical Areas Covered 📈
+- Workforce and human resources analytics  
+- Operational analysis  
+- Production and process analysis  
+- Sales performance analysis  
+- Marketing and customer analysis  
+
+---
+
+## Key Focus 💼
+- Data transformation and modeling  
+- KPI analysis and performance monitoring  
+- Interactive dashboards and executive reporting  
+- Data-driven decision support  
+
+---
+
+## Portfolio Structure 📂
+Each project is organized independently and includes:
+- Data sources  
+- Analytical approach  
+- Dashboards and reports  
+- Project documentation  
